@@ -8,7 +8,14 @@ New XKit is available on the Chrome Web Store.
 
 New XKit for Firefox is distributed by us from this repository.
 
-Simply click the `.xpi` file link on the [latest release](../releases/latest) page to install New XKit.
+Simply click the XPI file link on the [latest release](../releases/latest) page to install New XKit.
+
+If Firefox claims there is a connection error, right-click the XPI file link and select "Save Link As..." to download the file. Then, to install New XKit from the downloaded file:
+
+ - Navigate to **about:addons**
+ - Click the gear button in the upper-right
+ - Select "Install Add-on from file..."
+ - Find and open the XPI file
 
 ### Edge
 
