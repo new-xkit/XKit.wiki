@@ -1,7 +1,7 @@
 # New XKit wiki
 
 Welcome to the New XKit user wiki!  
-If you're looking for the developer documentation, head over to the [repository docs](tree/master/docs).
+If you're looking for the developer documentation, head over to the [repository docs](https://github.com/new-xkit/XKit/tree/master/docs).
 
 ## Contents
 
