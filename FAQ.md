@@ -6,7 +6,7 @@ Many XKit extensions do not currently work on the [new Tumblr dashboard](https:/
 
 See [**New dashboard: extension progress**](https://github.com/new-xkit/XKit/issues/1802) for which extensions you can expect to work on the new dash.
 
-You can currently switch back to the old dashboard via your [Dashboard Settings](https://www.tumblr.com/settings/dashboard). We expect this toggle to be available until 1st July 2020.
+The option to use the old dashboard has now been discontinued.
 
 ---
 
