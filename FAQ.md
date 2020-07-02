@@ -4,9 +4,10 @@
 
 Many XKit extensions do not currently work on the [new Tumblr dashboard](https://tumblr.zendesk.com/hc/en-us/articles/360045642454).
 
-See [**New dashboard: extension progress**](https://github.com/new-xkit/XKit/issues/1802) for which extensions you can expect to work on the new dash.
+We're updating extensions to work on the new dashboard as we can.  
+See [**New dashboard: extension progress**](https://github.com/new-xkit/XKit/issues/1802) for which extensions you can currently expect to work on the new dash.
 
-The option to use the old dashboard has now been discontinued.
+The option to use the old dashboard has now been discontinued. We expect any workarounds used to access it to be patched out soon.
 
 ---
 
