@@ -52,7 +52,7 @@ index f3b3039f..3cb1b5fe 100755
 (END)
 ```
 
-Run gulp build:webext to bundle the extension and load this into Firefox or Chrome.
+Run `npm build` to bundle the extension and load this into Firefox or Chrome.
 
 # Running the server
 
