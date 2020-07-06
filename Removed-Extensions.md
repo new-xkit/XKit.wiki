@@ -13,3 +13,7 @@ This extension added reblog buttons to your own posts on the dashboard, which Tu
 ### Alternative Timestamps
 
 The way the new dashboard works means that Timestamps can fetch time data without a network request. Alternative Timestamps is thus now entirely superceded by Timestamps.
+
+### Auto Load Images
+
+Auto Load Images automatically loaded externally-hosted images inserted into text posts and post captions via HTML editing. However, Tumblr has allowed uploading of images into text posts and post captions since 2015, meaning externally-hosted images in posts are now few and far-between.
