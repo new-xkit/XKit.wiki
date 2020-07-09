@@ -2,12 +2,18 @@
 
 #### **[x] extension doesn't work! Am I doing something wrong?**
 
-Many XKit extensions do not currently work on the [new Tumblr dashboard](https://tumblr.zendesk.com/hc/en-us/articles/360045642454).
+Most XKit extensions do not currently work on the [new Tumblr dashboard](https://tumblr.zendesk.com/hc/en-us/articles/360045642454).
 
 We're updating extensions to work on the new dashboard as we can.  
 See [**New dashboard: extension progress**](https://github.com/new-xkit/XKit/issues/1802) for which extensions you can currently expect to work on the new dash.
 
 The option to use the old dashboard has now been discontinued. We expect any workarounds used to access it to be patched out soon.
+
+---
+
+#### Is my post archive gone? Are my bookmarks lost forever?
+
+No. While some extensions may currently be unusable on the new dashboard, your XKit data is still there, just inaccessible.
 
 ---
 
