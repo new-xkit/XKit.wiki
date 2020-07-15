@@ -41,12 +41,6 @@ Since the new Tumblr web dashboard shares a codebase with the mobile site, any e
 
 ---
 
-#### **Why is there bread on my dashboard?**
-
-You've installed Edible Reblogs, not to be confused with Editable Reblogs.
-
----
-
 #### **Do you guys accept donations?**
 
 We don't - we're a group of volunteers, and the extension servers are powered by GitHub Pages, meaning we have no operating costs. Figuring out how to split donations between our developers/contributors wouldn't be worth the trouble.
