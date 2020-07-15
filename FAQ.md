@@ -11,6 +11,14 @@ The option to use the old dashboard has now been discontinued. We expect any wor
 
 ---
 
+#### When will [x] be updated?
+
+Due to the limited bandwidth of the project maintainers and contributors, it's completely impossible to say.
+
+Anything with a pending [Pull Request](https://github.com/new-xkit/XKit/pulls) can be expected to be updated before anything without one, but beyond that, there is no official priority or timescale for any given extension or feature being updated.
+
+---
+
 #### Is my post archive gone? Are my bookmarks lost forever?
 
 No. While some extensions may currently be unusable on the new dashboard, your XKit data is still there, just inaccessible.
