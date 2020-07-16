@@ -17,3 +17,7 @@ The way the new dashboard works means that Timestamps can fetch time data withou
 ### Auto Load Images
 
 Auto Load Images automatically loaded externally-hosted images inserted into text posts and post captions via HTML editing. However, Tumblr has allowed uploading of images into text posts and post captions since 2015, meaning externally-hosted images in posts are now few and far-between.
+
+### Soft Refresh
+
+Soft Refresh allowed you to fetch new posts on the dashboard without performing a full page reload, by clicking the dashboard icon or Tumblr logo. This behaviour is now native to the new Tumblr web experience.
