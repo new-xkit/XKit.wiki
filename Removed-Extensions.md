@@ -21,3 +21,7 @@ Auto Load Images automatically loaded externally-hosted images inserted into tex
 ### Soft Refresh
 
 Soft Refresh allowed you to fetch new posts on the dashboard without performing a full page reload, by clicking the dashboard icon or Tumblr logo. This behaviour is now native to the new Tumblr web experience.
+
+### Hermes
+
+This extension removed media from posts when you scrolled past them in order to improve performance, especially when using endless scrolling. However, Tumblr has since implemented that behaviour itself, so this extension no longer does anything.
