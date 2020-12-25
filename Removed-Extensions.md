@@ -25,3 +25,13 @@ Soft Refresh allowed you to fetch new posts on the dashboard without performing 
 ### Hermes
 
 This extension removed media from posts when you scrolled past them in order to improve performance, especially when using endless scrolling. However, Tumblr has since implemented that behaviour itself, so this extension no longer does anything.
+
+### Activity+
+
+This extension added features to the Activity page. It stopped working when the new Activity page was launched on September 11th 2020, and the majority of its features are now provided by Tumblr.
+
+- **Group notifications by post** – Tumblr started doing this by default sometime in 2018.
+- **Expand Tumblr-condensed reblog notes** – The new Activity page allows you to disable "Group similar notifications" in its Filters settings.
+- **Enable Filter Notes By Type** – The new Activity page's Filters settings also allows you to choose which activity types (likes, reblogs, replies, etc.) will be shown.
+
+The settings **Show timestamps on Notes** and **Hide the graphs (notes, new followers, etc.)** do not yet have replacements, but may later be implemented into the Timestamps and Tweaks extensions, respectively.
