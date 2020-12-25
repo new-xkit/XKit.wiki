@@ -28,7 +28,7 @@ This extension removed media from posts when you scrolled past them in order to 
 
 ### Activity+
 
-This extension added features to the Activity page. It stopped working when the new Activity page was launched on September 11th 2020, and the majority of its features are now provided by Tumblr.
+This extension added features to the Activity page. It stopped working when the new Activity page was launched in September 2020, and the majority of its features are now provided by Tumblr.
 
 - **Group notifications by post** – Tumblr started doing this by default sometime in 2018.
 - **Expand Tumblr-condensed reblog notes** – The new Activity page allows you to disable "Group similar notifications" in its Filters settings.
