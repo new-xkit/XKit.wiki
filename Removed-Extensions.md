@@ -35,3 +35,7 @@ This extension added features to the Activity page. It stopped working when the 
 - **Enable Filter Notes By Type** – The new Activity page's Filters settings also allows you to choose which activity types (likes, reblogs, replies, etc.) will be shown.
 
 The settings **Show timestamps on Notes** and **Hide the graphs (notes, new followers, etc.)** do not yet have replacements, but may later be implemented into the Timestamps and Tweaks extensions, respectively.
+
+### ReplyViewer
+
+This extension added a button to posts which, when clicked, opened a dialog to trawl that post's notes for replies (including reblog comments). This feature was designed at a time where replies would be included amongst the post's likes and comment-less reblogs, making replies hard to find; since Tumblr's notes viewer on posts now filters to replies by default (if the post has any), this feature is now obsolete.
