@@ -39,3 +39,7 @@ The settings **Show timestamps on Notes** and **Hide the graphs (notes, new foll
 ### ReplyViewer
 
 This extension added a button to posts which, when clicked, opened a dialog to trawl that post's notes for replies (including reblog comments). This feature was designed at a time where replies would be included amongst the post's likes and comment-less reblogs, making replies hard to find; since Tumblr's notes viewer on posts now filters to replies by default (if the post has any), this feature is now obsolete.
+
+### Iconified Notifications
+
+This extension replaced the action description in notifications with an appropriate badge for that notification type (like, reblog, reply, etc.); Tumblr has since added differently coloured badges to user avatars in notifications to visually differentiate them.
