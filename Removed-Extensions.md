@@ -43,3 +43,7 @@ This extension added a button to posts which, when clicked, opened a dialog to t
 ### Iconified Notifications
 
 This extension replaced the action description in notifications with an appropriate badge for that notification type (like, reblog, reply, etc.); Tumblr has since added differently coloured badges to user avatars in notifications to visually differentiate them.
+
+### Classic Notifications
+
+This extension was a nostalgia feature which added some notifications from the Activity page to the top of that blog's Posts page. It never left its experimental stage, and stopped working entirely when the old dashboard was discontinued. Additionally, Tumblr now provides a short list of recent notes via the Activity button in the site header.
