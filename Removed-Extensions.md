@@ -47,3 +47,7 @@ This extension replaced the action description in notifications with an appropri
 ### Classic Notifications
 
 This extension was a nostalgia feature which added some notifications from the Activity page to the top of that blog's Posts page. It never left its experimental stage, and stopped working entirely when the old dashboard was discontinued. Additionally, Tumblr now provides a short list of recent notes via the Activity button in the site header.
+
+### Separator
+
+This extension added a divider line to show where you left off on the dashboard. This behaviour was built into the new dashboard in November 2020 with the addition of the [“You’re caught up” carousel](https://changes.tumblr.com/post/634699268683448320/friday-november-13th-2020).
