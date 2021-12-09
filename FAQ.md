@@ -2,20 +2,12 @@
 
 #### **[x] extension doesn't work! Am I doing something wrong?**
 
-Most XKit extensions do not currently work on the [new Tumblr dashboard](https://tumblr.zendesk.com/hc/en-us/articles/360045642454).
-
-We're updating extensions to work on the new dashboard as we can.  
-See [**New dashboard: extension progress**](https://github.com/new-xkit/XKit/issues/1802) for which extensions you can currently expect to work on the new dash.
+Most XKit extensions do not work on the [new Tumblr dashboard](https://staff.tumblr.com/post/614312698534051840/dusting-off-the-cobwebs-over-the-past-couple-of).  
+See [**New dashboard: extension progress**](https://github.com/new-xkit/XKit/issues/1802) for which extensions you can expect to work on the new dash.
 
 The option to use the old dashboard has now been discontinued. We expect any workarounds used to access it to be patched out soon.
 
----
-
-#### When will [x] be updated?
-
-Due to the limited bandwidth of the project maintainers and contributors, it's completely impossible to say.
-
-Anything with a pending [Pull Request](https://github.com/new-xkit/XKit/pulls) can be expected to be updated before anything without one, but beyond that, there is no official priority or timescale for any given extension or feature being updated.
+A new version of the XKit framework, designed to target the new dashboard, can be found at [**AprilSylph/XKit-Rewritten**](https://github.com/AprilSylph/XKit-Rewritten#readme).
 
 ---
 
@@ -25,19 +17,9 @@ No. While some extensions may currently be unusable on the new dashboard, your X
 
 ---
 
-#### **Do you support iOS?**
+#### **Do you support mobile devices?**
 
-We don't. The XKit app for iOS never had its source code released, and none of our developer team write iOS apps.
-
-iOS doesn't support browser extensions, even for browsers which can install browser extensions on other mobile platforms.
-
----
-
-#### **Do you support Android?**
-
-Firefox for Android supports installing addons just the same as the desktop version.
-
-Since the new Tumblr web dashboard shares a codebase with the mobile site, any extensions that work on the new web should work on the mobile site, too. However, we remain primarily committed to targeting the desktop site, so some features may be missing or error-prone.
+We don't. The XKit app for iOS never had its source code released, and none of our developer team write mobile apps.
 
 ---
 
